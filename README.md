@@ -57,4 +57,4 @@ The Render site is https://quelvra.onrender.com/.
 
 ## License
 
-Source-available, see [LICENSE](LICENSE). Copyright (c) 2026 Darknode-Official (Manav Prasad).
+Source-available, see [LICENSE](LICENSE). Copyright (c) 2026 Darknode.
