@@ -39,10 +39,10 @@ The verifier uses its own numerics, separate from the solver's.
 npm test            # full test suite
 npm run bench       # benchmark: counts only verified-correct answers
 npm run coverage    # 270 problems across 17 areas (add -- --heldout for 75 more)
-npm run serve       # http://127.0.0.1:8080
+npm run serve       # http://127.0.0.1:8080 (needs python3)
 ```
 
-Node 20 or newer. There is nothing to install.
+Node 20 or newer. There are no packages to install.
 
 ## Deploy on Render
 

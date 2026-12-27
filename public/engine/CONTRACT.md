@@ -47,7 +47,7 @@ Every transformation that a user could see is recorded:
   sub: [StepRecord],                    // optional sub-steps
   kind: "equivalent" | "conditional" | "approximation" }
 ```
-Produce steps with `makeStep(...)` from `steps.js` once it exists; until then plain objects of this shape.
+Produce steps with `makeStep(...)` from `steps.js`.
 
 ## Solver result (what the orchestrator returns and the UI renders)
 
@@ -64,9 +64,9 @@ Produce steps with `makeStep(...)` from `steps.js` once it exists; until then pl
 ```
 
 ## Tests
-Tests live in `darknode-web/test/quelvra/*.test.js`, run with `node test/quelvra/run.js`
-(optionally `node test/quelvra/run.js poly` to filter by file name). Use the harness in
-`test/quelvra/harness.js`: `test(name, fn)`, `eq(actual, expected, msg)`, `ok(cond, msg)`,
+Tests live in `test/*.test.js`, run with `node test/run.js`
+(optionally `node test/run.js poly` to filter by file name). Use the harness in
+`test/harness.js`: `test(name, fn)`, `eq(actual, expected, msg)`, `ok(cond, msg)`,
 `throws(fn)`, `T(src)` (parse+simplify+toText), `rng(seed)` for property tests.
 Every module ships with unit tests AND property tests where a mathematical law exists.
 
