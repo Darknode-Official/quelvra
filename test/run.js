@@ -1,4 +1,4 @@
-// Quelvra test runner: node test/quelvra/run.js [filter]
+// Quelvra test runner: node test/run.js [filter]
 import { readdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
